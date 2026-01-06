@@ -150,6 +150,10 @@ function handleOperator (op) {
     if (operator === "-") previousValue = a - b;
     if (operator === "*") previousValue = a * b;
     if (operator === "/") previousValue = a / b;
+    
+    // 丸処理
+    result = Math.round(result * 1e12) / 1e12;
+    
   } else {
     previousValue = Number(currentValue);
   }
